@@ -1,9 +1,11 @@
 # Introduction
 
-This tutorial accompanies the NSF-CBMS Conference and Software Day on Topological Methods in Machine Learning and Artificial Intelligence, http://blogs.cofc.edu/cbms-tda2019/.
+This tutorial accompanies the 2019 NSF-CBMS Conference and Software Day on Topological Methods in Machine Learning and Artificial Intelligence, http://blogs.cofc.edu/cbms-tda2019/.
 It was written by Henry Adams, Melissa McGuirl, and Yitzchak Solomon. It uses code from scikit-learn (http://scikit-learn.org/stable/), Ripser (https://github.com/Ripser/ripser), and a variety of other places, referenced throughout the text.
 
 If you code up a cool related example, please let us know and we may add it to this repository!
+
+UPDATE: The repository https://github.com/ds4m/topological-data-analysis and https://github.com/ds4m/topological-data-analysis/wiki contain updated versions of several portions of this tutorial.
 
 
 # Persistent homology
